@@ -10,3 +10,6 @@ files and folders:
 * `style.css` - Controls the colors, design and mobile friendly layout.
 * `script.js` - Makes the filtering work, booking confirmation, and pop-up alerts.
 * `Images/` - Stores all the pictures included on the website.
+
+Live Demo Link: 
+* https://alyssam-alt.github.io/Kit-Tea-Website-2/
