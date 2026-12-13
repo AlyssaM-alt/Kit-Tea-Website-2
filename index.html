@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <Title> 🐈 Kit-Tea | Interactive Cat Cafe & Adoption Hub</Title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+        <script src="script.js" defer></script>
+    </head>
+    <body>
+        <header>
+            <a href="index.html" class="logo">🐈 Kit-Tea</a>
+            <nav>
+                <a href="index.html" class="active">Home</a>
+                <a href="menu.html">Menu</a>
+                <a href="cats.html">Cats</a>
+                <a href="book.html">Book</a>
+            </nav>
+        </header>
+
+        <main>
+            <!-- Banner -->
+            <section class="banner">
+                <h1>Kit-Tea Cat Cafe</h1>
+                <p>Sip a drink or eat a delicous treat while spending time with our lovable rescue cats looking for their forever homes.</p>
+                <a href="book.html" class="btn">Book Now</a>
+            </section>
+
+            <!-- About Cafe -->
+            <section class="about-box">
+                <h2>About Our Cafe 🐾</h2>
+                <p>Kit-Tea is a neighborhood cafe that brings cozy cafe dining and local animal rescue together under one roof. Grab a handcrafted tea or a pastry at the counter, then step inside our cat lounge to relax, study, and connect with cats looking for their forever homes.</p>
+            </section>
+
+            <!-- Featured Adoptable Kitty Cats-->
+            <section>
+                <h2>Featured Adoptable Cats!</h2>
+                <div class="cat-box">
+                    <article class="card">
+                        <img src="Images/Max.jpeg" alt="Tuxido cat with green eyes">
+                        <h3>Max</h3>
+                        <p>2 yrs - Male - Clingy</p>
+                    </article>
+                    <article class="card">
+                        <img src="Images/Ticket.jpeg" alt="fluffy calico cat with green eyes">
+                        <h3>Ticket</h3>
+                        <p>6 yrs - Female - Playful</p>
+                    </article>
+                    <article class="card">
+                        <img src="Images/Cash.jpg" alt="exotic bangel cat with green eyes">
+                        <h3>Cash</h3>
+                        <p>4 yrs - Male - Laidback</p>
+                    </article>
+                    <article class="card">
+                        <img src="Images/Luna.jpeg" alt="Small light brown kitten with brown eyes">
+                        <h3>Luna</h3>
+                        <p>6 mon - Female - Shy</p>
+                    </article>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <div class="footer-box">
+                <div>
+                    <h3>Contact Us!</h3>
+                    <p>Email: Kit-Tea_2026@gmail.com</p>
+                    <P>Phone: (555) 123-4567</P>
+                    <p><a href="book.html">Lounge Rules</a></p>
+                </div>
+                <div>
+                    <h3>Location & Hours</h3>
+                    <p>678 Kitty Ave S, Suite A</p>
+                    <p>Tues-Sun: 10:00 AM - 8:00 PM</p>
+                </div>
+                <div>
+                    <h3>Sign Up for News!</h3>
+                    <form id="newsletter-form">
+                        <label for="newsletter-email">Get updates on new cats:</label>
+                        <input type="email" id="newsletter-email" placeholder="Enter your email..." required>
+                        <button type="submit" class="btn">Sign up</button>
+                    </form>
+                    <p id="newsletter-feedback" style="margin-top: 0.5rem; font-size: 1rem; color: #ddcbb7;"></p>
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>

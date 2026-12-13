@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <Title>Book a Lounge Session | Kit-Tea</Title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+        <script src="script.js" defer></script>
+    </head>
+    <body>
+        <header>
+            <a href="index.html" class="logo">🐈 Kit-Tea</a>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="menu.html">Menu</a>
+                <a href="cats.html">Cats</a>
+                <a href="book.html" class="active">Book</a>
+            </nav>
+        </header>
+
+        <main>
+            <h1>Book Your Lounge Session Today!</h1>
+            <div class="grid-2">
+                <!--Reservation Form-->
+                <section class="card">
+                    <h2>Reservation Form</h2>
+                    <form id="booking-form">
+                        <div class="form-group">
+                            <label for="full-name">Full Name:</label>
+                            <input type="text" id="full-name" placeholder="Mylo Montoya" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email:</label>
+                            <input type="email" id="email" placeholder="Soup22@example.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="date">Select Date:</label>
+                            <input type="date" id="date" required>
+                        </div>
+
+                        <div class="form-group">
+                           <label for="time-slot">Time Slot:</label> 
+                           <select id="time-slot" required>
+                                <option value="">-- Choose a 1-hour session --</option>
+                                <option value="10:00 AM">10:00 AM - 11:00 AM</option>
+                                <option value="12:00 PM">12:00 PM - 1:00 PM</option>
+                                <option value="2:00 PM">2:00 PM - 3:00 PM</option>
+                                <option value="4:00 PM">4:00 PM - 5:00 PM</option>
+                                <option value="6:00 PM">6:00 PM - 7:00 PM</option>
+                           </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="guests">Guests (Max 5):</label>
+                            <input type="number" id="guests" min="1" max="5" value="1" required>
+                        </div>
+
+                        <button type="sumbit" class="btn">Confirm</button>
+                    </form>
+                    <p id="confirmation-msg"></p>
+                </section>
+                
+                <!--Lounge Rules & Location-->
+                <section class="card">
+                    <h2>Lounge Rules</h2>
+                    <ul class="rules-list">
+                        <li>Make sure to sanitize your hands before entering and exiting the cat lounge.</li>
+                        <li>Let sleeping cats rest, please do not wake or pick up cats without staff help.</li>
+                        <li>Please do not yell, use an inside voice.</li>
+                        <li>No flash photography.</li>
+                        <li>Only feed cats official Kit-Tea treats purchased from the cafe counter.</li>
+                    </ul>
+                    <div class="location-box">
+                        <h3>Location of Lounge</h3>
+                        <p><strong>Kit-Tea Cat Cafe</strong></p>
+                        <p>678 Kitty Ave S, Suite A</p>
+                        <p>open Tuesday-Sunday, 10:00 AM - 8:00 PM</p>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </body>
+</html>

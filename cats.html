@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <Title>Meet Our Cats | Kit-Tea</Title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+        <script src="script.js" defer></script>
+    </head>
+    <body>
+        <header>
+            <a href="index.html" class="logo">🐈 Kit-Tea</a>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="menu.html">Menu</a>
+                <a href="cats.html" class="active">Cats</a>
+                <a href="book.html">Book</a>
+            </nav>
+        </header>
+
+        <main>
+            <h1>Meet Our Cats!</h1>
+
+            <!--Filter Controls-->
+            <div class="filter-bar">
+                <span><strong>Filter by:</strong></span>
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="kitten">Kittens</button>
+                <button class="filter-btn" data-filter="adult">Cats</button>
+                <button class="filter-btn" data-filter="male">Male</button>
+                <button class="filter-btn" data-filter="female">Female</button>
+                <button class="filter-btn" data-filter="adoptable">Adoptable</button>
+            </div>
+
+            <!--Cat Gallery-->
+            <section class="grid-2" id="cat-gallery">
+                <article class="card filter-card" data-tags="adult male adoptable">
+                    <img src="Images/Cash.jpg" alt="exotic bangel cat with green eyes">
+                    <h3>Cash</h3>
+                    <p>Cash is a laidback gentlemen who loves sleeping and resting in windows.</p>
+                    <div>
+                        <span class="tag">Adult Cat</span>
+                        <span class="tag">Male</span>
+                        <span class="tag">Adoptable</span>
+                    </div>
+                    <button class="btn adopt-btn" data-cat="Cash" style="margin-top: 0.5rem;">Adopt Cash</button>
+                </article>
+
+                <article class="card filter-card" data-tags="kitten female adoptable">
+                    <img src="Images/Luna.jpeg" alt="Small light brown kitten with brown eyes">
+                    <h3>Luna</h3>
+                    <p>Luna is a curious but playful kitten who loves playing with string toys.</p>
+                    <div>
+                        <span class="tag">Kitten</span>
+                        <span class="tag">Female</span>
+                        <span class="tag">Adoptable</span>
+                    </div>
+                    <button class="btn adopt-btn" data-cat="Luna" style="margin-top: 0.5rem;">Adopt Luna</button>
+                </article>
+
+                <article class="card filter-card" data-tags="adult male adoptable">
+                    <img src="Images/Max.jpeg" alt="Tuxido cat with green eyes">
+                    <h3>Max</h3>
+                    <p>Max is super playful and vocal cat, he does not understand the concept of personal space.</p>
+                    <div>
+                        <span class="tag">Adult Cat</span>
+                        <span class="tag">Male</span>
+                        <span class="tag">Adoptable</span>
+                    </div>
+                    <button class="btn adopt-btn" data-cat="Max" style="margin-top: 0.5rem;">Adopt Max</button>
+                </article>
+
+                <article class="card filter-card" data-tags="kitten female adoptable">
+                    <img src="Images/Miso.jpeg" alt="small calico kitten with green eyes">
+                    <h3>Miso</h3>
+                    <p>Miso is a very shy kitten but once she gets comfortable shes super energetic.</p>
+                    <div>
+                        <span class="tag">Kitten</span>
+                        <span class="tag">Female</span>
+                        <span class="tag">Adoptable</span>
+                    </div>
+                    <button class="btn adopt-btn" data-cat="Miso" style="margin-top: 0.5rem;">Adopt Miso</button>
+                </article>
+
+                <article class="card filter-card" data-tags="adult female adoptable">
+                    <img src="Images/Ticket.jpeg" alt="fluffy calico cat with green eyes">
+                    <h3>Ticket</h3>
+                    <p>Ticket is a sweetheart who loves being pet under her chin.</p>
+                    <div>
+                        <span class="tag">Adult Cat</span>
+                        <span class="tag">Female</span>
+                        <span class="tag">Adoptable</span>
+                    </div>
+                    <button class="btn adopt-btn" data-cat="Ticket" style="margin-top: 0.5rem;">Adopt Ticket</button>
+                </article>
+
+                <article class="card filter-card" data-tags="adult female">
+                    <img src="Images/Tilly.jpeg" alt="cute white and gray cat with blue eyes">
+                    <h3>Tilly</h3>
+                    <p>Tilly is our permanent cafe resident who greets every guest with love.</p>
+                    <div>
+                        <span class="tag">Adult Cat</span>
+                        <span class="tag">Female</span>
+                        <span class="tag">Cafe Resident</span>
+                    </div>
+                </article>
+            </section>
+        </main>
+    </body>
+</html>

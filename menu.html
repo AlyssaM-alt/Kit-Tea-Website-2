@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <Title>Our Menu | Kit-Tea</Title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+        <script src="script.js" defer></script>
+    </head>
+    <body>
+        <header>
+            <a href="index.html" class="logo">🐈 Kit-Tea</a>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="menu.html" class="active">Menu</a>
+                <a href="cats.html">Cats</a>
+                <a href="book.html">Book</a>
+            </nav>
+        </header>
+
+        <main>
+            <h1>Our Menu</h1>
+
+            <!--Filter Controls-->
+            <div class="filter-bar">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="coffee">Coffee</button>
+                <button class="filter-btn" data-filter="tea">Tea</button>
+                <button class="filter-btn" data-filter="pastries">Pastries</button>
+                <button class="filter-btn" data-filter="treats">Cat Treats</button>
+            </div>
+
+            <!--Menu Area-->
+            <section class="grid-2">
+                <article class="card filter-card" data-tags="coffee">
+                    <img src="Images/Coffee.jpeg" alt="Carmel Cat-puccino with cat face foam art">
+                    <div class="card-title">
+                        <span>Carmel Cat-puccino</span>
+                        <span>$5.99</span>
+                    </div>
+                    <p>Rich espresso topped with milk, sweet caramel drizzle, and hand crafted cat foam art.</p>
+                </article>
+
+                <article class="card filter-card" data-tags="tea">
+                    <img src="Images/Sweet Tea.jpeg" alt="iced Sweet tea with lemon in a glass">
+                    <div class="card-title">
+                        <span>Sweet Tea</span>
+                        <span>$4.99</span>
+                    </div>
+                    <p>Handmade Sweet tea topped with ice and freshly cut lemon slices.</p>
+                </article>
+
+                <article class="card filter-card" data-tags="pastries">
+                    <img src="Images/Sugar Cookie.jpeg" alt="Sugar cookie shaped like a cat">
+                    <div class="card-title">
+                        <span>Cat Sugar Cookie</span>
+                        <span>$2.99</span>
+                    </div>
+                    <p>Soft sugar cookie decortated with choclate icing.</p>
+                </article>
+
+                <article class="card filter-card" data-tags="pastries">
+                    <img src="Images/Chocolate Chip.webp" alt="Chocolate chip cookie decorated like a cat paw print">
+                    <div class="card-title">
+                        <span>Paw-Print Chocolate Chip Cookie</span>
+                        <span>$3.99</span>
+                    </div>
+                    <p>Soft chocolate chip cookie decorated with chocolate chips.</p>
+                </article>
+
+                <article class="card filter-card" data-tags="treats">
+                    <img src="Images/Salmon Bites.jpeg" alt="Small bag of freeze dried salmon cat treats">
+                    <div class="card-title">
+                        <span>Salmon Bites (For Cats!)</span>
+                        <span>$2.99</span>
+                    </div>
+                    <p>Freeze-dried salmon treats you can hand feed to our lounge residents.</p>
+                </article>
+
+                <article class="card filter-card" data-tags="treats">
+                    <img src="Images/Licky Tube.jpeg" alt="Pack of tuna Lick Tubes for cats">
+                    <div class="card-title">
+                        <span>Lick Tube (For Cats!)</span>
+                        <span>$1.99</span>
+                    </div>
+                    <p>4 pack of lick tube treats you can hand feed to our lounge residents.</p>
+                </article>
+            </section>
+        </main>
+    </body>
+</html>
